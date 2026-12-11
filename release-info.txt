@@ -1,0 +1,1 @@
+Based on https://github.com/arendst/Tasmota/commit/6e1905e04ffec8addf4f040363ab500d0af6d5d7
